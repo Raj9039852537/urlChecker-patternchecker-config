@@ -1,7 +1,7 @@
 {
   "Youtube ➔ YT Music": {
-    "regex": "^(https?:\/\/w*m?.?)?youtube.com",
-    "replacement": "https:\/\/music.youtube.com",
+    "regex": "^(https?:\/\/w*m?.?)?youtube.com(?:\/live\/([^\/?#]+))?",
+    "replacement": "https:\/\/music.youtube.com${2:+/watch?v=$2}",
     "enabled": "true"
   },
   "Youtu.be ➔ YT Music": {
