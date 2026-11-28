@@ -187,6 +187,11 @@
     "replacement": "https:\/\/farside.link\/bibliogram\/u\/$2",
     "enabled": "true"
   },
+  "Instagram ➔ Imginn": { 
+    "regex": "^https?:\/\/(?:[a-z0-9-]+\\.)*?instagram\\.com\/(.*)",
+    "replacement": "https:\/\/imginn.com\/$1",
+    "enabled": true 
+  },
   "tinyurl": {
     "regex": "^https?:\\\/\\\/tinyurl\\.com\\\/(.*)",
     "replacement": "https:\/\/preview.tinyurl.com\/$1",
