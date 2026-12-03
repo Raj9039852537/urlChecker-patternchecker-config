@@ -1,0 +1,22 @@
+{
+  "just the GitHub project": {
+    "regex": "^(https?:\/\/github\\.com\/(([^\/]+)\/){2}).+",
+    "replacement": "$1"
+  },
+  "just the GitLab project": {
+    "regex": "^(https?:\/\/gitlab\\.com\/(([^\/]+)\/){2}).+",
+    "replacement": "$1"
+  },
+  "just the Codeberg project": {
+    "regex": "^(https?:\/\/codeberg\\.org\/(([^\/]+)\/){2}).+",
+    "replacement": "$1"
+  },
+  "usercontent to GitHub (404)": {
+    "regex": "^(https?:\/\/)[^\/]*githubusercontent\\.com\/(.*)",
+    "replacement": "$1github.com\/$2"
+  },
+  "refs/heads to blob (can fix redirected usercontent)": {
+    "regex": "^(https?:\/\/github\\.com\/.*)refs\/heads(.*)",
+    "replacement": "$1blob$2"
+  }
+}
